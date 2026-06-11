@@ -8,18 +8,20 @@ app_license = "mit"
 # Apps
 # ------------------
 
+website_route_rules = [
+    {"from_route": "/frontend/<path:app_path>", "to_route": "frontend"},
+]
+
 # required_apps = []
 
 # Each item in the list will be shown as an app in the apps page
-# add_to_apps_screen = [
-# 	{
-# 		"name": "hirelens",
-# 		"logo": "/assets/hirelens/logo.png",
-# 		"title": "HireLens",
-# 		"route": "/hirelens",
-# 		"has_permission": "hirelens.api.permission.has_app_permission"
-# 	}
-# ]
+add_to_apps_screen = [
+	{
+		"name": "hirelens",
+		"title": "HireLens",
+		"route": "/frontend",
+	}
+]
 
 # Includes in <head>
 # ------------------
